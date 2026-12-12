@@ -8,6 +8,12 @@ from sqlalchemy.engine import URL
 from sqlalchemy import create_engine, text
 from src.basemodels import insert_raw_incident_data
 
+def load_config():
+    with open(os.path.join("artifacts","config", "user.json"), 'r') as f:
+        config = json.load(f)
+    
+    return config
+
 def connect_to_database(db_config): 
     """
     Establish a connection to the database using SQLAlchemy.
