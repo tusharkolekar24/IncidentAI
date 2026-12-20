@@ -4,7 +4,7 @@ import json
 from src.utility import DIAGNOSTIC_QUERIES, env_config_grafana, parameters_grafana, env_config_newrelic, parameters_newrelic, db_config
 from src.grafana import load_grafana_data
 from src.newrelic import load_newrelic_data
-from src.support_function import unique_id, connect_to_database, insert_single_record, clean_artifacts
+from src.functions import unique_id, connect_to_database, insert_single_record, clean_artifacts
 from datetime import datetime, timezone
 
 user_input       = "Grafana and New Relic Data Extraction"

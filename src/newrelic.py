@@ -5,7 +5,7 @@ import requests
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from src.support_function import datetime_into_ms
+from src.functions import datetime_into_ms
 
 def timestamp_to_utc(timestamp_ms):
     """Convert Unix milliseconds to UTC ISO timestamp."""

@@ -47,3 +47,7 @@ db_config = {
      "POSTGRES_HOST": os.environ.get('POSTGRES_HOST'),
      "POSTGRES_DATABASE": os.environ.get('POSTGRES_DATABASE')
     }
+
+gpt_config = {"endpoint": os.environ.get('endpoint'),
+              "deployment":os.environ.get('deployment'),
+              "api_key": os.environ.get('api_key')}

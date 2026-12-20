@@ -508,3 +508,56 @@
 2026-12-12 20:09:36,019 | INFO | [OK] node_metrics: 0 series, 0 samples, 0 metric names
 2026-12-12 20:09:36,029 | INFO | [SAVED] artifacts\grafana\grafana_data_3aa23909-cf73-52ae-a3f0-63dfe360f163.json
 2026-12-12 20:09:36,029 | INFO | [DONE] Export completed. Output: artifacts
+2026-12-20 20:42:37,653 | INFO | ====================================================================
+2026-12-20 20:42:37,653 | INFO | Grafana Cloud Prometheus Diagnostics Exporter
+2026-12-20 20:42:37,653 | INFO | ====================================================================
+2026-12-20 20:42:37,653 | INFO | Grafana URL:      https://eagermamba3318.grafana.net
+2026-12-20 20:42:37,653 | INFO | Datasource UID:   grafanacloud-prom
+2026-12-20 20:42:37,653 | INFO | Start time UTC:   2026-11-28T18:30:00+00:00
+2026-12-20 20:42:37,653 | INFO | End time UTC:     2026-11-28T20:50:00+00:00
+2026-12-20 20:42:37,653 | INFO | Query step:       300s
+2026-12-20 20:42:37,653 | INFO | Output directory: artifacts
+2026-12-20 20:42:37,653 | INFO | ====================================================================
+2026-12-20 20:42:37,672 | INFO | [INFO] Checking datasource...
+2026-12-20 20:44:35,917 | INFO | ====================================================================
+2026-12-20 20:44:35,917 | INFO | Grafana Cloud Prometheus Diagnostics Exporter
+2026-12-20 20:44:35,917 | INFO | ====================================================================
+2026-12-20 20:44:35,917 | INFO | Grafana URL:      https://eagermamba3318.grafana.net
+2026-12-20 20:44:35,917 | INFO | Datasource UID:   grafanacloud-prom
+2026-12-20 20:44:35,917 | INFO | Start time UTC:   2026-11-28T18:30:00+00:00
+2026-12-20 20:44:35,917 | INFO | End time UTC:     2026-11-28T20:50:00+00:00
+2026-12-20 20:44:35,917 | INFO | Query step:       300s
+2026-12-20 20:44:35,917 | INFO | Output directory: artifacts
+2026-12-20 20:44:35,917 | INFO | ====================================================================
+2026-12-20 20:44:35,917 | INFO | [INFO] Checking datasource...
+2026-12-20 20:44:37,001 | INFO | [OK] Datasource: grafanacloud-eagermamba3318-prom (grafanacloud-prom)
+2026-12-20 20:44:37,002 | INFO | ====================================================================
+2026-12-20 20:44:37,002 | INFO | [INFO] Running diagnostics...
+2026-12-20 20:44:37,002 | INFO | [INFO] Running all_active_series...
+2026-12-20 20:44:37,176 | INFO | [OK] all_active_series: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:37,176 | INFO | [INFO] Running cpu_metrics...
+2026-12-20 20:44:37,354 | INFO | [OK] cpu_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:37,354 | INFO | [INFO] Running memory_metrics...
+2026-12-20 20:44:37,550 | INFO | [OK] memory_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:37,550 | INFO | [INFO] Running kubernetes_metrics...
+2026-12-20 20:44:37,713 | INFO | [OK] kubernetes_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:37,713 | INFO | [INFO] Running container_metrics...
+2026-12-20 20:44:37,880 | INFO | [OK] container_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:37,881 | INFO | [INFO] Running http_metrics...
+2026-12-20 20:44:38,059 | INFO | [OK] http_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:38,059 | INFO | [INFO] Running latency_duration_metrics...
+2026-12-20 20:44:38,213 | INFO | [OK] latency_duration_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:38,213 | INFO | [INFO] Running network_metrics...
+2026-12-20 20:44:38,395 | INFO | [OK] network_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:38,395 | INFO | [INFO] Running node_metrics...
+2026-12-20 20:44:38,561 | INFO | [OK] node_metrics: 0 series, 0 samples, 0 metric names
+2026-12-20 20:44:38,561 | INFO | [SAVED] artifacts\grafana\grafana_data_bfe434e9-0113-566c-af34-6cebae7a973b.json
+2026-12-20 20:44:38,561 | INFO | [DONE] Export completed. Output: artifacts
+2026-12-20 20:44:47,021 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:47,087 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:47,255 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:47,904 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:49,903 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:50,701 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:54,648 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-20 20:44:57,695 | INFO | HTTP Request: POST https://incident.openai.azure.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

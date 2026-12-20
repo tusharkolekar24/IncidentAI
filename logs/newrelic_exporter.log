@@ -488,3 +488,38 @@
 2026-12-12 20:09:41,526 | INFO | Truncated categories: ['logs']
 2026-12-12 20:09:41,539 | INFO | Output file: artifacts\newrelic\newrelic_data_3aa23909-cf73-52ae-a3f0-63dfe360f163.json
 2026-12-12 20:09:41,539 | INFO | NEW RELIC DATA EXTRACTION COMPLETED
+2026-12-20 20:44:38,561 | INFO | ============================================================
+2026-12-20 20:44:38,561 | INFO | NEW RELIC DATA EXTRACTION STARTED
+2026-12-20 20:44:38,561 | INFO | ============================================================
+2026-12-20 20:44:38,561 | INFO | Start time UTC: 2026-11-28T18:30:00+00:00
+2026-12-20 20:44:38,561 | INFO | End time UTC: 2026-11-28T20:50:00+00:00
+2026-12-20 20:44:38,561 | INFO | New Relic endpoint: https://api.newrelic.com/graphql
+2026-12-20 20:44:38,561 | INFO | Fetching category: logs
+2026-12-20 20:44:41,076 | INFO | logs: 5000 records
+2026-12-20 20:44:41,076 | INFO | Fetching category: transactions
+2026-12-20 20:44:41,491 | INFO | transactions: 0 records
+2026-12-20 20:44:41,491 | INFO | Fetching category: transaction_errors
+2026-12-20 20:44:41,859 | INFO | transaction_errors: 0 records
+2026-12-20 20:44:41,859 | INFO | Fetching category: http_5xx_errors
+2026-12-20 20:44:42,229 | INFO | http_5xx_errors: 0 records
+2026-12-20 20:44:42,229 | INFO | Fetching category: system_metrics
+2026-12-20 20:44:42,591 | INFO | system_metrics: 0 records
+2026-12-20 20:44:42,591 | INFO | Fetching category: distributed_traces
+2026-12-20 20:44:42,958 | INFO | distributed_traces: 0 records
+2026-12-20 20:44:42,958 | INFO | Fetching category: deployments
+2026-12-20 20:44:43,341 | INFO | deployments: 8 records
+2026-12-20 20:44:43,341 | INFO | Fetching category: ai_incidents
+2026-12-20 20:44:43,707 | INFO | ai_incidents: 0 records
+2026-12-20 20:44:43,707 | INFO | Fetching category: ai_issues
+2026-12-20 20:44:44,056 | INFO | ai_issues: 0 records
+2026-12-20 20:44:44,190 | INFO | Output saved: artifacts\newrelic\newrelic_data_bfe434e9-0113-566c-af34-6cebae7a973b.json
+2026-12-20 20:44:44,190 | INFO | ============================================================
+2026-12-20 20:44:44,190 | INFO | EXTRACTION SUMMARY
+2026-12-20 20:44:44,190 | INFO | ============================================================
+2026-12-20 20:44:44,190 | INFO | Total records: 5008
+2026-12-20 20:44:44,190 | INFO | Successful categories: 2
+2026-12-20 20:44:44,190 | INFO | Empty categories: 7
+2026-12-20 20:44:44,190 | INFO | Failed categories: 0
+2026-12-20 20:44:44,190 | INFO | Truncated categories: ['logs']
+2026-12-20 20:44:44,190 | INFO | Output file: artifacts\newrelic\newrelic_data_bfe434e9-0113-566c-af34-6cebae7a973b.json
+2026-12-20 20:44:44,190 | INFO | NEW RELIC DATA EXTRACTION COMPLETED
