@@ -51,8 +51,8 @@ The workflow follows this execution pattern:
 The workflow diagram below represents the orchestration implemented in
 the project.
 
-![IncidentAI workflow
-architecture](docs/images/workflow-IncidentAI.webp)
+<img width="1846" height="887" alt="workflow-IncidentAI" src="https://github.com/user-attachments/assets/63e04e63-15fe-4555-ba4b-2e7a1e4bdfaf" />
+
 
 > Update the image path if you store the workflow diagram in a different
 > location. The diagram can be regenerated from the workflow graph.
